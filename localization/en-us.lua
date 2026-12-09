@@ -65,6 +65,14 @@ return {
 					"Retrigger this card {C:attention}#1#d#2#{} times."
 				},
 			},
+			["m_goob_relic"] = {
+				["name"] = "Relic Card",
+				["text"] = {
+					"{C:mult}+#1#d#2#{} Mult.",
+					"{C:chips}+#3#d#4#{} Chips.",
+					"Retrigger this card {C:attention}#5#d#6#{} times."
+				}
+			}
 		},
 		["Other"] = {
 

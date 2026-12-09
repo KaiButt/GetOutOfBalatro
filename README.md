@@ -2,9 +2,10 @@ Get Out Of Balatro currently introduces:
 - 49 "Get Out Of Town" Mercenaries as Jokers
 - 1 "Warframe" Character as a Joker
 - 1 Trails Character as a Joker
-- 3 decks with deck sleeve mod compatibility! 
+- 3 decks with deck sleeve crossmod! 
 - a special Tag!
 - a flowery enhancement & a tarot to match
+- a relic enhancement upgrade for RevosVault crossmod!
 - a wonderful seal & a spectral to match!
 - a whacky edition
 - 3 challenges!
