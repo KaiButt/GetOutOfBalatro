@@ -55,7 +55,7 @@ SMODS.Joker {
             G.E_MANAGER:add_event(Event({
                 func = function()
                     if not next(SMODS.find_card("j_goob_Marie")) then
-                        local validMessages = { 'YAP!', 'Loading...', 'Got your nose', 'What will I say next?',
+                        local validMessages = { 'YAP!', 'Loading...', 'Deleting system32', 'ERR: NULL POINTER EXCEPTION', 'Got your nose', 'What will I say next?',
                             'Did someone say \'Cheese\'?', 'Why did the Petyr cross the road?', 'Pranked ya!', '67', '69',
                             '420', '80085', '1337', '@grok is this true', 'Calm Down', 'SKIP',
                             'Should have grabbed the tag', 'We have a Giraffe!', 'I saw Red vent in electrical!',
@@ -63,8 +63,8 @@ SMODS.Joker {
                             'Legendary Petyr has funnier jokes', 'moneymoney', 'This game is like Dark Souls', 'I\'d rather play GOOT™',
                             'there is no way a bee should be able to fly.', 'Kyrsaku is cool', 'Hamburger',
                             'What is this monopoly?', 'This is just like sonic', 'Wait, this isn\'t poker?',
-                            'Play that card!', 'PERRSONA!', 'Cinema', 'SO DANCE!', 'Happy Birthday!', '+8 antes',
-                            '+10,000 mult I promise', 'Such A Good Theory!', 'Yo Momma!',
+                            'Play that card!', 'PERRSONA!', 'Cinema', 'SO DANCE!', 'Happy Birthday!', '+8 antes', 'Pass GO', 'Call.',
+                            '+10,000 mult I promise', 'Such A Good Theory!', 'Yo Momma!', 'Where is the Petyr printer?',
                             'This message is so freakishly long you cant possibly read it before it expir--', 'TIME',
                             'FATE!', 'Hey Petyr!', 'This Is Fine!', 'Trolo', 'Git Gud!', '-1 Hand', 'Game Over!', 'Yummy' }
                         card_eval_status_text(context.blueprint_card or card, "extra", nil, nil, nil, {
@@ -82,7 +82,7 @@ SMODS.Joker {
             card.ability.extra.handsInReserve = card.ability.extra.handsInReserve + card.ability.extra.additionalGranted
             if next(SMODS.find_card("j_goob_Marie")) then
                 local marieMessages = { 'Pretty Lady!', 'Hand returned', 'I am in trouble',
-                    'I do not want to make her angry', 'Blessed By Marie', 'I\'m not a tsundere!', 'Listen to the lady' }
+                    'I do not want to make her angry', 'Blessed By Marie', 'I\'m not a tsundere!', 'I do not want any trouble', 'Kai\'s beloved', '+1 Peach', 'Listen to the lady' }
                 return {
                     message = pseudorandom_element(marieMessages, pseudoseed('seed')),
                     delay = 1.5,
@@ -95,7 +95,7 @@ SMODS.Joker {
         end
         if context.buying_card and context.card ~= card then
             local buyQuotes = { 'Fair trade..', 'Do not forget about interest!', 'Shoulda bought the other one',
-                'Decisions..decisions..' }
+                'Decisions..decisions..', 'I would be at this screen for hours', 'did not get decision paralysis!' }
             card_eval_status_text(card, "extra", nil, nil, nil, {
                 message = pseudorandom_element(buyQuotes, pseudoseed('seed')),
                 delay = 1.8,
@@ -119,7 +119,7 @@ SMODS.Joker {
                 'Admit it, I\'m a better Mr.Bones!', 'Hand number go burr', 'and I was 2 blinds away from retirement!',
                 'YA\' NEED A LITTLE REVIVE?', 'Petyr, title: ante 8 slayer',
                 'It has to go through me, before it goes through you!', 'I AM the Petyr that TALKS.',
-                'Wait why do I hear final boss music', 'FOR MARIE!', 'Did you laugh?', '+1 Ultimate Point', 'This is just your first phase' }
+                'Wait why do I hear final boss music', 'FOR MARIE!', 'Did you laugh?', '+1 Ultimate Point', 'This is just your first phase', 'for those who come after' }
             card_eval_status_text(card, "extra", nil, nil, nil, {
                 message = pseudorandom_element(deathQuotes, pseudoseed('seed')),
                 delay = 3.3,
@@ -132,7 +132,7 @@ SMODS.Joker {
             if context.card.ability.name == 'Jobingles' or context.card.ability.name == 'Jobangles' or context.card.ability.name == 'Marie' then
                 local binglesQuotes = { 'Monster!', 'Do you want to have a bad time?', 'I am banning you.', 'timeout',
                     'idiot box is that way', 'Sleep with one eye open', 'Too far...', 'Is this competitive GOOT?',
-                    'Micah...' }
+                    'Micah...', 'too many Events I guess' }
                 card_eval_status_text(card, "extra", nil, nil, nil, {
                     message = pseudorandom_element(binglesQuotes, pseudoseed('seed')),
                     delay = 1.8,
@@ -144,7 +144,7 @@ SMODS.Joker {
             elseif context.card.ability.name == 'Kerry' then
                 local kerryQuotes = { 'Read the card!', 'Misplay!', 'You made him sad, not mad!', 'I miss him already',
                     'I hope you didn\'t expect a transformation there', 'He\'s hulk--oh wait, no he isn\'t',
-                    'All\'s well that ends well' }
+                    'All\'s well that ends well', 'Idk how to say idiot in spanish so pretend I did' }
                 card_eval_status_text(card, "extra", nil, nil, nil, {
                     message = pseudorandom_element(kerryQuotes, pseudoseed('seed')),
                     delay = 1.8,
@@ -155,7 +155,7 @@ SMODS.Joker {
                 })
             elseif context.card.ability.name == 'Kerry_rage' then
                 local kerryAngyQuotes = { 'That is one way to get rid of him!', 'Timeout, Ker',
-                    'He was giving off bad vibes', 'He will get over it' }
+                    'He was giving off bad vibes', 'He will get over it', 'Debuff immune, destroy immune, but not sell immune'}
                 card_eval_status_text(card, "extra", nil, nil, nil, {
                     message = pseudorandom_element(kerryAngyQuotes, pseudoseed('seed')),
                     delay = 1.8,
@@ -178,7 +178,7 @@ SMODS.Joker {
             elseif context.card.ability.name ~= 'Petyr' then
                 local witnessQuotes = { 'I won\'t squeal!', 'Not me next!', 'Trade and barter',
                     'At least you aren\'t a hoarder!', 'Who buys these anyway?', 'Did I just witness a murder?',
-                    'Warning: you got money', 'Yeah, that joker needs a buff', 'Waste of space eliminated',
+                    'Warning: you got money', 'Yeah, that joker needs a buff', 'not as good as me!', 'ya\' you need the space', 'Waste of space eliminated',
                     'but nobody came...' }
                 card_eval_status_text(card, "extra", nil, nil, nil, {
                     message = pseudorandom_element(witnessQuotes, pseudoseed('seed')),
@@ -192,7 +192,7 @@ SMODS.Joker {
         end
         if context.skip_blind then
             local skipQuotes = { 'You sure?', 'No takes backs', 'Gold bot roll 1d6', 'RIP shop', 'Bold strategy, cotton',
-                'Obtained tag: get Petyr!', 'That blind would have been too easy',
+                'Obtained tag: get Petyr!', 'Are you rushing or are you dragging?', 'That blind would have been too easy',
                 'You would have lost that blind anyway', 'That tag better be worth it', 'Where is the time to talk?',
                 'Rushing...', 'PLAY', 'Coward!' }
             card_eval_status_text(card, "extra", nil, nil, nil, {
