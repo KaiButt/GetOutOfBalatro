@@ -123,9 +123,8 @@ return {
 					"{C:attention}abandoned deck{} on any difficulty."
 				},
 				["text"] = {
-					"Replaces the lowest",
-					"{C:attention}three{} ranks with",
-					"a {C:attention}copy{} of each face card."
+					"Start run with the lowest",
+					"{C:attention}three{} ranks removed",
 				}
 			},
 			["b_goob_chronomancer"] = {
@@ -172,9 +171,8 @@ return {
 					"on any difficulty."
 				},
 				["text"] = {
-					"Replaces the lowest",
-					"{C:attention}three{} ranks with",
-					"a {C:attention}copy{} of each face card."
+					"Start run with the lowest",
+					"{C:attention}three{} ranks removed",
 				}
 			},
 			["sleeve_goob_sohiSleeve_alt"] = {
